@@ -10,7 +10,7 @@ Our environments and busy lives reduce the time we can spend on making healthy c
 We want to create an app that helps users with self-management (monitoring, tracking, and scheduling) of nutritional, exercise and medical-related activities and provides useful information/functions such as healthy food substitutions in recipes, nutritional breakdown/analysis of meals, and exercise vidoes/plans. 
 
 ### About App
-After you download the codes, run backend first and then run frontend. It would have a login and register page. When user login, it jumps to home page which leads to a recipe and video search like below images.
+After you download the codes, We have to run backend first using command "npm start" and then run frontend with command "ng serve". It would have a login and register page. When user logins into the application, it redirects to the home page which leads to a recipe search, nutritional analysis and video search like below images.
 
 
 ### Important Code Snippet 
