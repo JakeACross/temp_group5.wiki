@@ -1,6 +1,6 @@
 Welcome to the temp_group5 wiki!
 
-# Name: Health Management App
+#                                                               Health Management App
 
 # Team Id: 5
 # Team members
