@@ -27,22 +27,15 @@ After you download the codes, run backend first and then run frontend. It would 
 ![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/recipe%20service.PNG?raw=true)
 
 ### Output
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(308).png?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(307).png?raw=true)
 ![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
-![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
-
-![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
-
-![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
-
-![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
-
-![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
-
-![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
-
-![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
-
-![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
-
-v
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(301).png?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(302).png?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(303).png?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(304).png?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(306).png?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(307).png?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(309).png?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(310).png?raw=true)
 
