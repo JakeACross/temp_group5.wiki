@@ -3,6 +3,14 @@ Welcome to the temp_group5 wiki!
 # Name: Health Management App
 
 # Team Id: 5
+# Team members
+* Sai Krishna Chilukuri (scznc@mail.umkc.edu)
+* Jake Cross (jackgw@mail.umkc.edu)
+
+# Team member roles
+* Sai Krishna Chilukuri: Registration, Login and Recipe search
+* Jake Cross: Video search
+
 
 ### Background
 
