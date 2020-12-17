@@ -43,8 +43,9 @@ After you download the codes, We have to run backend first using command "npm st
 ![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(302).png?raw=true)
 ![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(303).png?raw=true)
 ![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(304).png?raw=true)
-![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(306).png?raw=true)
-![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(307).png?raw=true)
 ![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(309).png?raw=true)
 ![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(310).png?raw=true)
+
+### MongoDB Cloud
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(306).png?raw=true)
 
