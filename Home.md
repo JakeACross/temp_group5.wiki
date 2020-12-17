@@ -14,7 +14,35 @@ After you download the codes, run backend first and then run frontend. It would 
 
 
 ### Important Code Snippet 
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/index.PNG?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/reg%20and%20log.PNG?raw=true)
 ![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/auth.PNG?raw=true)
-![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/auth.PNG?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/reg.PNG?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/log.PNG?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/three%20tabs.PNG?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/drop%20downs.PNG?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/recipe.PNG?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/popup.PNG?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/nutritional%20analysis.PNG?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/recipe%20service.PNG?raw=true)
+
 ### Output
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
+
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
+
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
+
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
+
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
+
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
+
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
+
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/Screenshot%20(300).png?raw=true)
+
+v
 
