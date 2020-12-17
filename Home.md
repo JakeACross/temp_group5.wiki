@@ -14,6 +14,7 @@ After you download the codes, run backend first and then run frontend. It would 
 
 
 ### Important Code Snippet 
-
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/auth.PNG?raw=true)
+![](https://github.com/JakeACross/temp_group5/blob/main/Documentation/auth.PNG?raw=true)
 ### Output
 
